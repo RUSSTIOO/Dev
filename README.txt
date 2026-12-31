@@ -1,7 +1,22 @@
-DEV EMPIRE 1972 — ORIGINAL PROJECT FILES
+DEV EMPIRE 1972
 
-Open index.html in a browser. Keep the css and js folders beside index.html.
-The original Three.js library and Google Font are still loaded from their original online CDN URLs,
-so an internet connection is needed for those external resources.
+A 3D game development studio simulator set in 1972.
 
-This is a structural split of the original file; gameplay and design were not intentionally changed.
+How to Play
+
+* Open the game through the GitHub Pages website.
+* Interact with the studio and its management systems.
+* Build and manage your game development company.
+
+Requirements
+
+An internet connection is required to load external resources, including Three.js and Google Fonts.
+
+Project Structure
+
+* index.html — Complete standalone game, including CSS and JavaScript.
+* README.txt — Project information and instructions.
+
+Play Online
+
+https://russtioo.github.io/Dev/
